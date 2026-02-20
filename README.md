@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://discord.com/users/1466535548691812487">
-    <img src="https://lanyard.cnrad.dev/api/1466535548691812487?idleMessage=Hi%20I'm%20Kaelic&showDisplayName=true&theme=dark" alt="Discord Presence">
+    <img src="https://lanyard.cnrad.dev/api/1466535548691812487" alt="Discord Presence">
   </a>
 </div>
 <h1 align="center">Hello 👋, I'm Kaelix</h1>
